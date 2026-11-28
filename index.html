@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoPulse AI | Enterprise Carbon Intelligence</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            eco: {
+              dark: '#090d16',
+              navy: '#0f172a',
+              slate: '#1e293b',
+              forest: '#064e3b',
+              pine: '#065f46',
+              emerald: '#059669',
+              emeraldHover: '#047857',
+              mint: '#10b981',
+              bright: '#34d399',
+              soft: '#d1fae5',
+              tint: '#ecfdf5',
+              light: '#f0fdf4',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-eco-navy antialiased bg-white selection:bg-eco-soft selection:text-eco-forest">
+
+  <!-- Navigation Header -->
+  <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+      <!-- Brand Logo -->
+      <a href="#" class="text-2xl font-bold tracking-tight text-eco-pine flex items-center">
+        Eco<span class="text-eco-mint">Pulse</span>.ai
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="hidden md:flex items-center gap-7">
+        <li><a href="#about" class="text-slate-600 hover:text-eco-emerald font-medium transition-colors">About</a></li>
+        <li><a href="#services" class="text-slate-600 hover:text-eco-emerald font-medium transition-colors">Products</a></li>
+        <li><a href="#team" class="text-slate-600 hover:text-eco-emerald font-medium transition-colors">Team</a></li>
+        <li>
+          <a href="#contact" class="bg-eco-emerald hover:bg-eco-emeraldHover text-white font-semibold px-5 py-2.5 rounded-lg transition-all shadow-sm hover:shadow">
+            Get Demo
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-eco-forest hover:bg-eco-tint focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3 shadow-lg">
+      <a href="#about" class="mobile-link block py-2 text-slate-700 hover:text-eco-emerald font-medium">About</a>
+      <a href="#services" class="mobile-link block py-2 text-slate-700 hover:text-eco-emerald font-medium">Products</a>
+      <a href="#team" class="mobile-link block py-2 text-slate-700 hover:text-eco-emerald font-medium">Team</a>
+      <a href="#contact" class="mobile-link block text-center bg-eco-emerald hover:bg-eco-emeraldHover text-white font-semibold py-2.5 rounded-lg mt-2">
+        Get Demo
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero / Introduction Section -->
+  <section id="about" class="py-20 sm:py-24 px-4 sm:px-6 bg-gradient-to-br from-eco-light via-eco-tint to-emerald-100/50 text-center flex items-center justify-center">
+    <div class="max-w-3xl mx-auto">
+      <span class="inline-flex items-center gap-1.5 bg-eco-soft text-eco-pine px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-5 shadow-xs">
+        <span aria-hidden="true">🚀</span> Backed by Top-Tier VCs
+      </span>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-eco-forest tracking-tight leading-tight mb-5">
+        Decarbonizing Enterprises with Advanced AI
+      </h1>
+      <p class="text-base sm:text-xl text-slate-600 max-w-2xl mx-auto mb-9 leading-relaxed">
+        EcoPulse helps Indian and global corporations track, simulate, and eliminate Scope 1, 2, and 3 emissions in real-time with predictive machine learning models.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="#contact" class="w-full sm:w-auto bg-eco-emerald hover:bg-eco-emeraldHover text-white font-semibold px-8 py-4 rounded-xl transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+          Schedule a Demo
+        </a>
+        <a href="#services" class="w-full sm:w-auto bg-white hover:bg-eco-tint text-eco-emerald border-2 border-eco-emerald font-semibold px-8 py-3.5 rounded-xl transition-all">
+          Explore Platform
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements / Metrics Section -->
+  <section class="bg-eco-forest text-white py-12 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div class="p-2">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-eco-bright mb-1">2.4M Tons</h2>
+        <p class="text-slate-300 text-sm sm:text-base">Carbon Tracked Monthly</p>
+      </div>
+      <div class="p-2">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-eco-bright mb-1">45+</h2>
+        <p class="text-slate-300 text-sm sm:text-base">Enterprise Clients</p>
+      </div>
+      <div class="p-2">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-eco-bright mb-1">34%</h2>
+        <p class="text-slate-300 text-sm sm:text-base">Avg. Emission Reduction</p>
+      </div>
+      <div class="p-2">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-eco-bright mb-1">99.8%</h2>
+        <p class="text-slate-300 text-sm sm:text-base">Audit Accuracy</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products & Services Section -->
+  <section id="services" class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h2 class="text-3xl sm:text-4xl font-bold text-eco-navy mb-3">Our AI Products & Services</h2>
+      <p class="text-slate-500 text-base">End-to-end software solutions designed for rigorous ESG compliance and net-zero roadmaps.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Product 1 -->
+      <article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl border border-slate-200 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-eco-tint text-2xl flex items-center justify-center mb-5" aria-hidden="true">📊</div>
+          <h3 class="text-xl font-bold text-eco-navy mb-3">PulseScope ESG Engine</h3>
+          <p class="text-slate-500 text-sm sm:text-base leading-relaxed">
+            Automated data connectors for ERP, utility bills, and supply chain logistics to generate audit-ready BRSR and GHG reports instantly.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100">
+          <button type="button" onclick="selectInterest('PulseScope ESG Engine')" class="text-sm font-semibold text-eco-emerald hover:text-eco-pine inline-flex items-center gap-1 cursor-pointer">
+            Request product walkthrough →
+          </button>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl border border-slate-200 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-eco-tint text-2xl flex items-center justify-center mb-5" aria-hidden="true">⚡</div>
+          <h3 class="text-xl font-bold text-eco-navy mb-3">GridOptimizer AI</h3>
+          <p class="text-slate-500 text-sm sm:text-base leading-relaxed">
+            Machine learning models that predict factory power loads, optimize renewable energy mix, and lower industrial carbon footprints.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100">
+          <button type="button" onclick="selectInterest('GridOptimizer AI')" class="text-sm font-semibold text-eco-emerald hover:text-eco-pine inline-flex items-center gap-1 cursor-pointer">
+            Request product walkthrough →
+          </button>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl border border-slate-200 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-eco-tint text-2xl flex items-center justify-center mb-5" aria-hidden="true">🤝</div>
+          <h3 class="text-xl font-bold text-eco-navy mb-3">SupplyChain Decarbonizer</h3>
+          <p class="text-slate-500 text-sm sm:text-base leading-relaxed">
+            Tier-1 and Tier-2 supplier engagement portal with automated carbon calculators and reduction milestone trackers.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100">
+          <button type="button" onclick="selectInterest('SupplyChain Decarbonizer')" class="text-sm font-semibold text-eco-emerald hover:text-eco-pine inline-flex items-center gap-1 cursor-pointer">
+            Request product walkthrough →
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Team Members Section -->
+  <section id="team" class="py-20 px-4 sm:px-6 bg-slate-50 border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-eco-navy mb-3">Leadership Team</h2>
+        <p class="text-slate-500 text-base">Builders, researchers, and climate tech veterans on a mission to secure a sustainable future.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Team Member 1 -->
+        <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-slate-200 transition-all">
+          <div class="h-64 overflow-hidden bg-slate-200">
+            <img 
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" 
+              onerror="this.onerror=null;this.src='https://placehold.co/600x500/064e3b/ffffff?text=Dr.+Ananya+Sen';"
+              alt="Dr. Ananya Sen" 
+              class="w-full h-full object-cover object-top"
+            >
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-eco-navy mb-0.5">Dr. Ananya Sen</h3>
+            <span class="block text-eco-emerald text-xs font-semibold uppercase tracking-wide mb-3">Co-Founder & CEO</span>
+            <p class="text-slate-500 text-sm leading-relaxed">
+              Ex-Google AI research lead, PhD in Machine Learning from IIT Madras.
+            </p>
+          </div>
+        </article>
+
+        <!-- Team Member 2 -->
+        <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-slate-200 transition-all">
+          <div class="h-64 overflow-hidden bg-slate-200">
+            <img 
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" 
+              onerror="this.onerror=null;this.src='https://placehold.co/600x500/064e3b/ffffff?text=Rahul+Verma';"
+              alt="Rahul Verma" 
+              class="w-full h-full object-cover object-top"
+            >
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-eco-navy mb-0.5">Rahul Verma</h3>
+            <span class="block text-eco-emerald text-xs font-semibold uppercase tracking-wide mb-3">Co-Founder & CTO</span>
+            <p class="text-slate-500 text-sm leading-relaxed">
+              Former Principal Architect at AWS, scaling distributed cloud systems.
+            </p>
+          </div>
+        </article>
+
+        <!-- Team Member 3 -->
+        <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-slate-200 transition-all">
+          <div class="h-64 overflow-hidden bg-slate-200">
+            <img 
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" 
+              onerror="this.onerror=null;this.src='https://placehold.co/600x500/064e3b/ffffff?text=Priya+Rangarajan';"
+              alt="Priya Rangarajan" 
+              class="w-full h-full object-cover object-top"
+            >
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-eco-navy mb-0.5">Priya Rangarajan</h3>
+            <span class="block text-eco-emerald text-xs font-semibold uppercase tracking-wide mb-3">Head of Sustainability</span>
+            <p class="text-slate-500 text-sm leading-relaxed">
+              12+ years advising Fortune 500 companies on carbon markets and net-zero policies.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h2 class="text-3xl sm:text-4xl font-bold text-eco-navy">Trusted by Industry Leaders</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Testimonial 1 -->
+      <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 border-l-4 border-l-eco-emerald flex flex-col justify-between">
+        <p class="italic text-slate-700 text-base leading-relaxed mb-6">
+          "EcoPulse cut down our compliance reporting cycle from 6 weeks to just 3 days. Their automated Scope 3 tracking is a game-changer for our manufacturing units."
+        </p>
+        <div>
+          <strong class="block text-eco-navy font-semibold">Vikram Singhania</strong>
+          <span class="text-xs text-slate-500">Chief Sustainability Officer, Apex Motors India</span>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 border-l-4 border-l-eco-emerald flex flex-col justify-between">
+        <p class="italic text-slate-700 text-base leading-relaxed mb-6">
+          "The predictive analytics engine helped us identify energy wastage points across our data centers, saving over ₹1.2 Cr in energy costs within the first year."
+        </p>
+        <div>
+          <strong class="block text-eco-navy font-semibold">Neha Kulkarni</strong>
+          <span class="text-xs text-slate-500">VP of Operations, CloudScale Tech</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-4 sm:px-6 bg-eco-navy text-white">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Contact Info -->
+      <div class="space-y-5">
+        <span class="inline-block bg-emerald-400/15 text-eco-bright text-xs font-semibold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+          Enterprise Solutions
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-eco-bright leading-tight">
+          Accelerate Your Net-Zero Journey
+        </h2>
+        <p class="text-slate-300 text-base leading-relaxed">
+          Talk to our climate solutions team to see a live walkthrough of the EcoPulse platform tailored to your industry.
+        </p>
+        <div class="pt-4 space-y-3 border-t border-slate-800 text-sm sm:text-base text-slate-200">
+          <p class="flex items-center gap-2.5">
+            <span>📍</span>
+            <span>Indiranagar, Bengaluru, Karnataka 560038</span>
+          </p>
+          <p class="flex items-center gap-2.5">
+            <span>📞</span>
+            <span>+91 80 4567 8900</span>
+          </p>
+          <p class="flex items-center gap-2.5">
+            <span>✉️</span>
+            <span>hello@ecopulse.ai</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form id="demo-form" class="bg-eco-slate p-6 sm:p-8 rounded-2xl border border-slate-700 shadow-2xl space-y-4">
+        <div>
+          <label for="full-name" class="sr-only">Full Name</label>
+          <input 
+            id="full-name" 
+            type="text" 
+            placeholder="Full Name" 
+            required 
+            class="w-full px-4 py-3 rounded-xl border border-slate-600 bg-eco-navy text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-eco-mint focus:border-transparent text-sm"
+          >
+        </div>
+
+        <div>
+          <label for="work-email" class="sr-only">Work Email Address</label>
+          <input 
+            id="work-email" 
+            type="email" 
+            placeholder="Work Email Address" 
+            required 
+            class="w-full px-4 py-3 rounded-xl border border-slate-600 bg-eco-navy text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-eco-mint focus:border-transparent text-sm"
+          >
+        </div>
+
+        <div>
+          <label for="company-name" class="sr-only">Company Name</label>
+          <input 
+            id="company-name" 
+            type="text" 
+            placeholder="Company Name" 
+            required 
+            class="w-full px-4 py-3 rounded-xl border border-slate-600 bg-eco-navy text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-eco-mint focus:border-transparent text-sm"
+          >
+        </div>
+
+        <div>
+          <label for="company-size" class="sr-only">Select Company Size</label>
+          <select 
+            id="company-size" 
+            required 
+            class="w-full px-4 py-3 rounded-xl border border-slate-600 bg-eco-navy text-white focus:outline-none focus:ring-2 focus:ring-eco-mint focus:border-transparent text-sm"
+          >
+            <option value="">Select Company Size</option>
+            <option value="50-200">50 - 200 Employees</option>
+            <option value="200-1000">200 - 1,000 Employees</option>
+            <option value="1000+">1,000+ Employees</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="esg-goals" class="sr-only">Tell us about your ESG goals</label>
+          <textarea 
+            id="esg-goals" 
+            placeholder="Tell us about your ESG goals..." 
+            rows="4" 
+            required 
+            class="w-full px-4 py-3 rounded-xl border border-slate-600 bg-eco-navy text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-eco-mint focus:border-transparent text-sm"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-eco-emerald hover:bg-eco-emeraldHover text-white font-semibold py-3.5 px-6 rounded-xl transition-all shadow-md hover:shadow-lg cursor-pointer text-base">
+          Request Consultation
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-eco-dark text-slate-400 text-center py-6 px-4 text-sm border-t border-slate-800/80">
+    <p>&copy; 2026 EcoPulse Technologies Private Limited. All rights reserved.</p>
+  </footer>
+
+  <!-- Custom Consultation Modal (Replaces alert) -->
+  <div id="consultation-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl transform transition-all border border-emerald-100">
+      <div class="w-14 h-14 bg-eco-soft text-eco-emerald rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+        ✓
+      </div>
+      <h3 class="text-2xl font-bold text-eco-navy mb-2">Consultation Requested</h3>
+      <p id="modal-message" class="text-slate-600 text-sm leading-relaxed mb-6">
+        Thank you for reaching out to EcoPulse AI. Our climate solutions architects will contact you shortly to schedule your tailored platform demo.
+      </p>
+      <button id="close-modal-btn" class="w-full bg-eco-emerald hover:bg-eco-emeraldHover text-white font-semibold py-3 px-6 rounded-xl transition-colors cursor-pointer">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Pre-fill Product Interest & Scroll to Contact Form
+    function selectInterest(productName) {
+      const goalsTextarea = document.getElementById('esg-goals');
+      const contactSection = document.getElementById('contact');
+
+      if (goalsTextarea) {
+        goalsTextarea.value = `We would like to schedule a technical demo of ${productName} for our sustainability reporting and decarbonization roadmap.`;
+      }
+      if (contactSection) {
+        contactSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // Handle Form Submission with Custom Modal
+    const demoForm = document.getElementById('demo-form');
+    const modal = document.getElementById('consultation-modal');
+    const modalMessage = document.getElementById('modal-message');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+
+    demoForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const fullName = document.getElementById('full-name').value.trim();
+      const companyName = document.getElementById('company-name').value.trim();
+      const workEmail = document.getElementById('work-email').value.trim();
+
+      modalMessage.textContent = `Thank you, ${fullName}! We have received your consultation request for ${companyName}. A calendar invite and platform overview have been dispatched to ${workEmail}.`;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      demoForm.reset();
+    });
+
+    closeModalBtn.addEventListener('click', () => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    });
+  </script>
+</body>
+</html>
